@@ -1,6 +1,3 @@
-From: https://github.com/erlang/otp/wiki/Writing-good-commit-messages
-Edited: Name of example software. From Erlang/OTP to <Insert Software Name Here>
-
 Good commit messages serve at least three important purposes:
 
 * To speed up the reviewing process.
@@ -28,6 +25,7 @@ DO
 * Write the summary line and description of what you have done in the imperative mode, that is as if you were commanding someone. Write "fix", "add", "change" instead of "fixed", "added", "changed".
 * Always leave the second line blank.
 * Line break the commit message (to make the commit message readable without having to scroll horizontally in `gitk`).
+* English
 
 DON'T
 -----
@@ -42,3 +40,4 @@ References
 The following blog post has a nice discussion of commit messages:
 
 "On commit messages":http://who-t.blogspot.com/2009/12/on-commit-messages.html
+From https://github.com/erlang/otp/wiki/Writing-good-commit-messages with certain modifications
