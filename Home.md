@@ -1,0 +1,1 @@
+NOTE: These are only guidelines
